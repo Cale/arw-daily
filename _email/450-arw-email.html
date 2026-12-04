@@ -1,0 +1,44 @@
+---
+layout: shell-arw-email.njk
+issue: 450
+issuedate: December 5, 2026
+---
+<!-- START MAIN CONTENT AREA -->
+<tr>
+    <td class="wrapper">
+        <div style="display: block;margin-bottom: 10px;font-weight: normal;line-height: 1.5;font-family: Helvetica, Arial, sans-serif;font-size: 14px;color: rgb(122, 122, 122);text-align: right"><strong>Issue {{ issue }} </strong>{{ issuedate }}</div>
+        <!-- TOP LINKS -->
+        <h1 style="display: block;font-size: 20px;font-weight: bold;margin: 0;line-height: 1.3;margin: 0;padding: 0 0 20px 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;font-family: Helvetica, Arial, sans-serif;font-size: 20px;line-height: 1;color: rgb(26, 109, 143);font-weight: normal"><strong>Top Links</strong></h1>
+        {% for links in collections.links %}{% if links.data.linktype == 'link' and links.data.issue == issue %}
+                <p style="font-family: Helvetica, Arial, sans-serif;"><strong><span style="font-size: 18px; color: #f1592a"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;" data-type="url" target="_blank" data-name="{{ links.data.linkname }}">{{ links.data.title }}</a></span></strong><br>{{ links.data.excerpt }}<br><span class="e2ma-style" style="color: rgb(26, 109, 143)">{{ links.data.source }}</span></p>{% endif %}
+        {% endfor %}
+        <!-- APPS -->
+        <h1 style="display: block;font-size: 20px;font-weight: bold;margin: 0;line-height: 1.3;margin: 0;padding: 0 0 20px 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;font-family: Helvetica, Arial, sans-serif;font-size: 20px;line-height: 1;color: rgb(26, 109, 143);font-weight: normal"><strong>Apps</strong></h1>
+        {% for links in collections.links %}{% if links.data.linktype == 'app' and links.data.issue == issue %}
+                <p style="font-family: Helvetica, Arial, sans-serif;"><strong><span style="font-size: 18px; color: #f1592a"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;" data-type="url" target="_blank" data-name="{{ links.data.linkname }}">{{ links.data.title }}</a></span></strong><br>{{ links.data.excerpt }}<br><span class="e2ma-style" style="color: rgb(26, 109, 143)">{{ links.data.source }}</span></p>{% endif %}
+        {% endfor %}
+        <!-- EVENTS -->  
+        <h1 style="display: block;font-size: 20px;font-weight: bold;margin: 0 0 0 40px;line-height: 1.3;padding: 20px 0 5px 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;font-family: Helvetica, Arial, sans-serif;font-size: 20px;line-height: 1;color: rgb(26, 109, 143);font-weight: normal; border-bottom: 1px dashed rgb(26, 109, 143)"><strong>Upcoming Events</strong></h1>  
+        <div style="margin: 20px 40px 0 40px;">  
+        {% for event in collections.futureevents limit:4 %}  
+                <p style="font-family: Helvetica, Arial, sans-serif;"><span style="font-size: 18px; color: #f1592a"><a href="{{ event.data.sourceurl }}" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;" data-type="url" target="_blank" data-name="{{ event.data.linkname }}">{{ event.data.title }}</a></span><br><strong style="font-size: 15px;">{{ event.data.eventdate | formatDate }}{% if event.data.eventdateend > event.data.eventdate %}
+            &mdash; {{ event.data.eventdateend | formatDate}}
+         {% endif %}</strong></p>
+        {% endfor %}
+        <p style="font-family: Helvetica, Arial, sans-serif;"><span style="font-size: 18px; color: #f1592a"><a href="https://daily.hamweekly.com/events/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;" data-type="url" target="_blank" data-name="more-events">See more events</a></span></p>
+        </div>
+        <!-- VIDEO -->
+        <h1 style="display: block;font-size: 20px;font-weight: bold;margin: 0;line-height: 1.3;margin: 0;padding: 30px 0 20px 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;font-family: Helvetica, Arial, sans-serif;font-size: 20px;line-height: 1;color: rgb(26, 109, 143);font-weight: normal"><strong>Video</strong></h1>
+        {% for links in collections.links %}{% if links.data.linktype == 'video' and links.data.issue == issue %}
+                <p style="font-family: Helvetica, Arial, sans-serif;"><strong><span style="font-size: 18px; color: #f1592a"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;" data-type="url" target="_blank" data-name="{{ links.data.linkname }}">{{ links.data.title }}</a></span></strong><br>{{ links.data.excerpt }}<br><span class="e2ma-style" style="color: rgb(26, 109, 143)">{{ links.data.source }}</span></p>{% endif %}
+        {% endfor %}
+        <h1 style="display: block;font-size: 20px;font-weight: bold;margin: 0;line-height: 1.3;margin: 0;padding: 30px 0 20px 0;border: 0;font-size: 100%;font: inherit;vertical-align: baseline;font-family: Helvetica, Arial, sans-serif;font-size: 20px;line-height: 1;color: rgb(26, 109, 143);font-weight: normal"><strong>Editor's Corner</strong></h1>
+        <div style="padding: 0 0 0 0;"><p style="font-family: Helvetica, Arial, sans-serif;">Hi, my name is Cale (K4HCK) and I'm the editor of Amateur Radio Weekly.</p>
+        <p style="font-family: Helvetica, Arial, sans-serif;">The most-clicked link from <a href="https://hamweekly.com/archive/amateur-radio-weekly-issue-449/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">last week's newsletter</a> was the article from the M17 Project <a href="https://m17project.org/2026/11/27/tcp-ip-over-the-air-with-linht/?utm_source=amateur-radio-weekly&utm_medium=email&utm_campaign=newsletter" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">demonstrating TCP/IP over the air with their SDR based HT</a>. The idea of a radio plugging into a laptop via USB and being automatically recognized as a networking device just like a Wi-Fi dongle is a Ham Radio Holy Grail in my mind. This type of "plug-and-play appliance" approach to radio is a long time coming. I'm looking forward to the public release of this software.</p>
+        <p style="font-family: Helvetica, Arial, sans-serif;">Speaking of Holy Grails, this week I took a deeper look at <a href="https://github.com/baitisj/ragtime" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">Ragtime</a> thanks to the <a href="https://youtu.be/nZ1kV6IecT0?t=596" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">demo video</a> posted by KM6LYW. Finally, we're seeing an on-air Ham Radio chat application that mirrors the likes of Slack or IRC without the need for an internet connection. The best part is the "normal" conversations happening on this app. No macros, and very little CW shortcode. Just normal chat room stuff.</p>
+        <p style="font-family: Helvetica, Arial, sans-serif;">General feedback regarding this newsletter or the content within is always welcome. Got a link to share? Simply hit reply.</p>
+        <p style="font-family: Helvetica, Arial, sans-serif;">73<br>Cale<br>K4HCK</p>
+        <p style="font-family: Helvetica, Arial, sans-serif;">P.S. Thanks to <a href="https://myemma.com/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">Emma</a> for providing the service that delivers these emails into inboxes each week.</p>
+        </div>
+    </td>
+</tr>

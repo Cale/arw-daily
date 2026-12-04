@@ -8,7 +8,7 @@ tags:
 - post
 - Maps
 ---
-*The following is a message from Shack Atlas:*
+*Editor's note: The following is a message from Shack Atlas. Shack Atlas is currently reviewing additional states as shipping options.*
 
 Product news from [Shack Atlas](https://www.shackatlas.com/), the maker: On November 30 we opened a small US shop that prints an azimuthal equidistant map on a 16″ × 32″ rubber-backed desk mat. Instead of using one map for every shack, we center the projection on the midpoint of the operator’s four- or six-character Maidenhead locator.
 
