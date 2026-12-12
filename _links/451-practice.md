@@ -1,6 +1,6 @@
 ---
 title: Ham Radio Technician practice test
-excerpt: Practice for the US amateur radio Technician exam with every question in the current public pool and a plain explanation for each answer. Nothing is locked and there is no sign-up.
+excerpt: Practice for the US Amateur Radio Technician exam with every question in the current public pool and a plain explanation for each answer. Nothing is locked and there is no sign-up.
 source: Lattice Nepal
 sourceurl: https://prep.latticenepal.com/ham-technician-practice-test/
 linkname: practice
