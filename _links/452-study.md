@@ -1,6 +1,6 @@
 ---
 title: Free Ham Radio exam prep & FCC practice tests
-excerpt: Practice every FCC question for Technician, General, and Extra: adaptive study, realistic mock exams, flashcards, and detailed progress tracking.
+excerpt: 'Practice every FCC question for Technician, General, and Extra: adaptive study, realistic mock exams, flashcards, and detailed progress tracking.'
 source: KO6OGZ
 sourceurl: https://centauriacademy.app/
 linkname: study
