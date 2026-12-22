@@ -36,10 +36,11 @@ This page highlights some of the best publications, organizations, and overall l
 - [Prep Comms](https://hamradionetwork.com/prepcomms)
 - [HamRadio360](http://hamradio360.com/)
 
-### News
+### News & News Aggregators
 
 - [Ham Radio Newsline](https://www.arnewsline.org/)
 - [ICQ Podcast News](https://www.icqpodcast.com/news)
+- [HamDaily](https://hamdaily.com/)
 
 ### Blogs
 
