@@ -5,7 +5,7 @@ excerpt: Series 36 will transmit SSTV images from the International Space Statio
 source: ARISS
 sourceurl: https://mastodon.hams.social/@ARISS_Intl/117876171849206899
 eventdate: 2026-12-31
-eventdateend: 2027-01-09
+eventdateend: 2027-01-08
 tags:
 - post
 - event
