@@ -1,6 +1,6 @@
 ---
 title: Code Quick
-excerpt: Learn Morse Code Faster with a Proven System. Trusted since 1980 by 60,000+ operators worldwide. Designed for beginners and learners who struggled with other methods.
+excerpt: Learn Morse Code faster with a proven system. Trusted since 1980 by 60,000+ operators worldwide. Designed for beginners and learners who struggled with other methods.
 source: Code Quick
 sourceurl: https://www.cq2k.com/
 linkname: codequick

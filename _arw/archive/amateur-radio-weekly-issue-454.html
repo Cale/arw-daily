@@ -1,0 +1,40 @@
+---
+layout: shell-arw-archive.njk
+subject: Digital voice fragmenting, Ham Radio game, Letterman + Ham Radio
+issue: 454
+issuedate: 2027-01-02
+tags:
+- emailarchive
+---
+<div class="archive-issue-date"><strong>Issue {{ issue }} </strong>{{ issuedate | date: "%B %e, %Y" }}</div>
+                <h1>Top links</h1>{% for links in collections.links %}{% if links.data.linktype == 'link' and links.data.issue == issue %}
+                <p><span class="archive-headline"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" target="_blank">{{ links.data.title }}</a></span><br>{{ links.data.excerpt }}<br><span class="archive-source">{{ links.data.source }}</span></p>{% endif %}{% endfor %}
+                <h1>Apps</h1>{% for links in collections.links %}{% if links.data.linktype == 'app' and links.data.issue == issue %}
+                <p><span class="archive-headline"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" target="_blank">{{ links.data.title }}</a></span><br>{{ links.data.excerpt }}<br><span class="archive-source">{{ links.data.source }}</span></p>{% endif %}{% endfor %}
+                <!-- EVENTS -->
+                <div class="events">
+                    <h1>Upcoming Events</h1>  
+                    {% assign events_reversed = collections.events | reverse %}
+                    {% for event in events_reversed %}
+                        {% assign eventend   = event.data.eventdateend | date: "%Y%m%d" | plus: 0 %}
+                        {% assign eventstart = event.data.eventdate    | date: "%Y%m%d" | plus: 0 %}
+                        {% assign issuesenddate = issuedate            | date: "%Y%m%d" | plus: 0 %}
+                        {% if eventend >= issuesenddate %}    
+                            <p><a href="{{ event.data.sourceurl }}" target="_blank">{{ event.data.title }}</a><br><strong>{{ event.data.eventdate | formatDate }}{% if eventend != eventstart %} &mdash; {{ event.data.eventdateend | formatDate }}{% endif %}</strong></p>
+                            {% assign shown = shown | plus: 1 %}
+                            {% if shown >= 4 %}{% break %}{% endif %}
+                        {% endif %}
+                    {% endfor %}
+                </div>
+                <h1>Video</h1>{% for links in collections.links %}{% if links.data.linktype == 'video' and links.data.issue == issue %}
+                <p><span class="archive-headline"><a href="{{ links.data.sourceurl }}{{ links.data.urlparams }}" target="_blank">{{ links.data.title }}</a></span><br>{{ links.data.excerpt }}<br><span class="archive-source">{{ links.data.source }}</span></p>{% endif %}{% endfor %}
+                <h1>Editor's Corner</h1>
+                <div style="padding: 0 0 0 0;"><p style="font-family: Helvetica, Arial, sans-serif;">Hi, my name is Cale (K4HCK) and I'm the editor of Amateur Radio Weekly.</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">Take the <a href="https://forms.gle/axfvrTCHubXu6Fud7" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">Amateur Radio Weekly reader survey</a>!</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">The most-clicked link from <a href="https://hamweekly.com/archive/amateur-radio-weekly-issue-452/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">December 19th's newsletter</a> was Hackaday's reporting on a Baofeng being <a href="https://hackaday.com/2026/12/11/baofeng-dm-32-radio-hacked-over-the-air/?utm_source=amateur-radio-weekly&utm_medium=email&utm_campaign=newsletter" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">hacked over the air</a>. As the article states, it's a realization that radios are just computers running software that requires proper input sanitation methods.</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">I was sad to hear that <a href="https://www.icqpodcast.com/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">ICQ Podcast</a> has recorded their <a href="https://www.icqpodcast.com/download-the-show/2026/12/27/icqpodcast-episode-500-thank-you-farewell-and-73s" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">final show</a>. I spent a few short minutes with Martin, Dan, and Colin at one of the tables in the food area of Hamvention a few years ago. They were as welcoming and friendly as can be.</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">Kudos to the entire ICQ crew for the incredible body of work that they've produced since 2008. And good for them for going out on top at a nice round number of 500 episodes.</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">General feedback regarding this newsletter or the content within is always welcome. Got a link to share? Simply hit reply.</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">73<br>Cale<br>K4HCK</p>
+                <p style="font-family: Helvetica, Arial, sans-serif;">P.S. Thanks to <a href="https://myemma.com/" style="font-weight: inherit; color: #f1592a; font-family: Helvetica, Arial, sans-serif;">Emma</a> for providing the service that delivers these emails to inboxes each week.</p>
+                </div>

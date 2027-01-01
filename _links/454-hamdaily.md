@@ -1,6 +1,6 @@
 ---
 title: HamDaily
-excerpt: Real-time propagation, space weather and DX spots — fused with a fast, always-fresh stream of ham radio news from across the web. Set it as your homepage and never miss an opening.
+excerpt: Real-time propagation, space weather and DX spots — fused with a fast, always-fresh stream of Ham Radio news from across the web. Set it as your homepage and never miss an opening.
 source: HamDaily
 sourceurl: https://hamdaily.com/
 linkname: hamdaily
